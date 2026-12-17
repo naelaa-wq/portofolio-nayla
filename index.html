@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nayla Rahma — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a href="#home" class="navbar-brand" aria-label="Nayla Rahma — Kembali ke Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Nayla Rahma</span>
+      </a>
+
+      <button
+        type="button"
+        class="navbar-toggle"
+        id="navbar-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="navbar-menu"
+      >
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+      </button>
+
+      <ul class="navbar-menu" id="navbar-menu">
+        <li class="navbar-item">
+          <a href="#home" class="navbar-link is-active" aria-current="page">Home</a>
+        </li>
+        <li class="navbar-item">
+          <a href="#about" class="navbar-link">About</a>
+        </li>
+        <li class="navbar-item">
+          <a href="#skills" class="navbar-link">Skills</a>
+        </li>
+        <li class="navbar-item">
+          <a href="#contact" class="navbar-link">Contact</a>
+        </li>
+        <li class="navbar-item">
+          <a href="#pesan" class="navbar-link">Pesan</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero section" aria-labelledby="hero-headline">
+      <div class="hero-decor hero-decor--circle" aria-hidden="true"></div>
+      <div class="hero-decor hero-decor--blob" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow hero-animate" style="--delay: 0.05s;">
+            <span class="badge">Digital Business Student</span>
+            <span class="hero-name">Nayla Rahma</span>
+          </div>
+
+          <h1 id="hero-headline" class="hero-headline hero-animate" style="--delay: 0.14s;">
+            Turning Ideas Into Creative Digital Experiences.
+          </h1>
+
+          <p class="hero-description hero-animate" style="--delay: 0.22s;">
+            Hi! I'm Nayla, a Digital Business student who loves exploring creativity, business, and technology. Welcome to my personal space where I share my interests, skills, and journey.
+          </p>
+
+          <div class="hero-actions hero-animate" style="--delay: 0.3s;">
+            <a href="#about" class="btn btn-primary hero-nav-btn">About Me</a>
+            <a href="#contact" class="btn btn-secondary hero-nav-btn">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-media hero-animate" style="--delay: 0.18s;">
+          <div class="hero-photo-wrapper">
+            <div class="hero-photo-accent" aria-hidden="true"></div>
+            <div class="hero-photo-ring" aria-hidden="true"></div>
+
+            <div class="hero-photo-frame is-fallback" id="hero-photo-frame">
+              <img
+                src="profile.jpeg"
+                alt="Foto profil Nayla Rahma"
+                class="hero-photo"
+                id="hero-photo"
+                loading="eager"
+              />
+
+              <div class="hero-photo-placeholder" id="hero-photo-placeholder" aria-label="Placeholder foto profil Nayla Rahma">
+                <div class="placeholder-monogram" aria-hidden="true">NR</div>
+                <p class="placeholder-name">Nayla Rahma</p>
+                <span class="placeholder-role">Digital Business</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="badge">Personal Story</span>
+          <h2 id="about-title" class="section-title">About Me</h2>
+          <p class="section-subtitle">Get to know me a little better.</p>
+        </header>
+
+        <div class="about-overview">
+          <!-- Profile -->
+          <article class="about-profile-card" aria-labelledby="about-profile-heading">
+            <div class="about-block-head">
+              <span class="about-block-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21a8 8 0 0 0-16 0" />
+                  <circle cx="12" cy="8" r="4" />
+                </svg>
+              </span>
+              <h3 id="about-profile-heading" class="about-block-title">Profile</h3>
+            </div>
+            <p class="about-profile-text">
+              Hi! I'm Nayla Rahma, mahasiswa Bisnis Digital yang punya ketertarikan di dunia bisnis, kreativitas, dan digital technology. Aku suka explore hal-hal baru, mengembangkan kemampuan diri, dan mencoba berbagai pengalaman yang bisa bikin aku grow. I'm a communicative, adaptable, and detail-oriented person. Aku juga senang bekerja sama dengan orang lain, sharing ideas, dan selalu open to new opportunities. For me, every experience is a chance to learn, improve, and be a better version of myself.
+            </p>
+          </article>
+
+          <!-- Education -->
+          <article class="about-education-card" aria-labelledby="about-education-heading">
+            <div class="about-block-head">
+              <span class="about-block-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10L12 5 2 10l10 5 10-5z" />
+                  <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+                </svg>
+              </span>
+              <h3 id="about-education-heading" class="about-block-title">Education</h3>
+            </div>
+
+            <ol class="education-timeline">
+              <li class="education-item is-current">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <div class="education-content">
+                  <span class="education-status">Currently Studying</span>
+                  <h4 class="education-school">Politeknik Negeri Banjarmasin</h4>
+                  <p class="education-program">D4 – Bisnis Digital</p>
+                </div>
+              </li>
+
+              <li class="education-item">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <div class="education-content">
+                  <span class="education-status education-status--past">Graduated in 2025</span>
+                  <h4 class="education-school">SMAN 2 Jorong</h4>
+                  <p class="education-program">Senior High School</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+        </div>
+
+        <!-- Hobbies -->
+        <div class="about-group" aria-labelledby="about-hobbies-heading">
+          <div class="about-group-header">
+            <h3 id="about-hobbies-heading" class="about-group-title">Hobbies</h3>
+            <span class="about-group-line" aria-hidden="true"></span>
+          </div>
+
+          <div class="hobbies-grid">
+            <div class="hobby-card">
+              <span class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+                  <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+                </svg>
+              </span>
+              <span class="hobby-label">Listening to Music</span>
+            </div>
+
+            <div class="hobby-card">
+              <span class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="5" width="20" height="14" rx="2" />
+                  <path d="M7 5v14M17 5v14M2 12h20M2 8.5h5M2 15.5h5M17 8.5h5M17 15.5h5" />
+                </svg>
+              </span>
+              <span class="hobby-label">Watching Movies</span>
+            </div>
+
+            <div class="hobby-card">
+              <span class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+              </span>
+              <span class="hobby-label">Traveling</span>
+            </div>
+
+            <div class="hobby-card">
+              <span class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              </span>
+              <span class="hobby-label">Reading Books</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interests -->
+        <div class="about-group" aria-labelledby="about-interests-heading">
+          <div class="about-group-header">
+            <h3 id="about-interests-heading" class="about-group-title">Interests</h3>
+            <span class="about-group-line" aria-hidden="true"></span>
+          </div>
+
+          <div class="interests-grid">
+            <div class="interest-card">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 11l18-5v12L3 13v-2z" />
+                  <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+                </svg>
+              </div>
+              <h4 class="interest-title">Digital Marketing</h4>
+            </div>
+
+            <div class="interest-card">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                  <circle cx="12" cy="12" r="4" />
+                </svg>
+              </div>
+              <h4 class="interest-title">Business &amp; Entrepreneurship</h4>
+            </div>
+
+            <div class="interest-card">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="12" rx="2" />
+                  <path d="M2 20h20M9 16v4M15 16v4" />
+                </svg>
+              </div>
+              <h4 class="interest-title">Technology</h4>
+            </div>
+          </div>
+        </div>
+
+        <!-- Goals -->
+        <div class="about-group" aria-labelledby="about-goals-heading">
+          <div class="about-group-header">
+            <h3 id="about-goals-heading" class="about-group-title">Goals</h3>
+            <span class="about-group-line" aria-hidden="true"></span>
+          </div>
+
+          <div class="goals-grid">
+            <div class="goal-card">
+              <span class="goal-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22v-9" />
+                  <path d="M12 13c-4 0-6-3-6-7 4 0 6 3 6 7z" />
+                  <path d="M12 11c0-4 2-7 6-7 0 4-2 7-6 7z" />
+                </svg>
+              </span>
+              <div class="goal-body">
+                <span class="goal-step">Goal 01</span>
+                <h4 class="goal-title">Personal Growth</h4>
+              </div>
+            </div>
+
+            <div class="goal-card">
+              <span class="goal-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                  <polyline points="16 7 22 7 22 13" />
+                </svg>
+              </span>
+              <div class="goal-body">
+                <span class="goal-step">Goal 02</span>
+                <h4 class="goal-title">Career Development in Digital Business</h4>
+              </div>
+            </div>
+
+            <div class="goal-card">
+              <span class="goal-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" />
+                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                  <path d="M2 13h20" />
+                </svg>
+              </span>
+              <div class="goal-body">
+                <span class="goal-step">Goal 03</span>
+                <h4 class="goal-title">Professional Experience</h4>
+              </div>
+            </div>
+
+            <div class="goal-card">
+              <span class="goal-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-4h16l1 4" />
+                  <path d="M4 9v11h16V9" />
+                  <path d="M9 20v-6h6v6" />
+                </svg>
+              </span>
+              <div class="goal-body">
+                <span class="goal-step">Goal 04</span>
+                <h4 class="goal-title">Build My Own Business</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills section section--mint" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="badge">My Capabilities</span>
+          <h2 id="skills-title" class="section-title">Skills</h2>
+          <p class="section-subtitle">Things I can do and skills I'm continuously developing.</p>
+        </header>
+
+        <!-- Soft Skills -->
+        <div class="skills-category" aria-labelledby="soft-skills-heading">
+          <div class="skills-category-header">
+            <div class="skills-category-badge">
+              <span class="skills-category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </span>
+              <h3 id="soft-skills-heading" class="skills-category-title">Soft Skills</h3>
+            </div>
+            <span class="skills-category-count">7 Skills</span>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card skill-card--soft">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Communication Skills</h4>
+                <p class="skill-desc">Kemampuan berkomunikasi dengan baik.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--soft">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                  <line x1="12" y1="19" x2="12" y2="22" />
+                  <line x1="8" y1="22" x2="16" y2="22" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Public Speaking</h4>
+                <p class="skill-desc">Percaya diri berbicara di depan umum.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--soft">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="17 1 21 5 17 9" />
+                  <path d="M3 11V9a4 4 0 0 1 4-4h14" />
+                  <polyline points="7 23 3 19 7 15" />
+                  <path d="M21 13v2a4 4 0 0 1-4 4H3" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Adaptability</h4>
+                <p class="skill-desc">Mudah beradaptasi dengan lingkungan baru.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--soft">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="7" r="3" />
+                  <circle cx="17" cy="9" r="2.5" />
+                  <path d="M3 20v-1a5 5 0 0 1 10 0v1" />
+                  <path d="M15 20v-1a4 4 0 0 1 6 0v1" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Teamwork</h4>
+                <p class="skill-desc">Mampu bekerja sama dalam tim.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--soft">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <circle cx="11" cy="11" r="3" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Attention to Detail</h4>
+                <p class="skill-desc">Teliti dan memperhatikan hal-hal kecil.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--soft">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18h6" />
+                  <path d="M10 22h4" />
+                  <path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Creativity</h4>
+                <p class="skill-desc">Mampu menghasilkan ide-ide kreatif.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--soft">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Problem Solving</h4>
+                <p class="skill-desc">Mampu mencari solusi ketika menghadapi masalah.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Hard Skills -->
+        <div class="skills-category" aria-labelledby="hard-skills-heading">
+          <div class="skills-category-header">
+            <div class="skills-category-badge">
+              <span class="skills-category-icon skills-category-icon--hard" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </span>
+              <h3 id="hard-skills-heading" class="skills-category-title">Hard Skills</h3>
+            </div>
+            <span class="skills-category-count">5 Skills</span>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card skill-card--hard">
+              <div class="skill-icon skill-icon--hard" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                  <path d="M2 2l7.586 7.586" />
+                  <circle cx="11" cy="11" r="2" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Graphic Design</h4>
+                <p class="skill-desc">Desain grafis.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--hard">
+              <div class="skill-icon skill-icon--hard" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="4" />
+                  <circle cx="9.5" cy="9.5" r="2" />
+                  <path d="M21 15l-4.5-4.5a2 2 0 0 0-2.83 0L6 18" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Canva</h4>
+                <p class="skill-desc">Membuat desain menggunakan Canva.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--hard">
+              <div class="skill-icon skill-icon--hard" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10" />
+                  <line x1="12" y1="20" x2="12" y2="4" />
+                  <line x1="6" y1="20" x2="6" y2="14" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Digital Marketing</h4>
+                <p class="skill-desc">Pemasaran digital.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--hard">
+              <div class="skill-icon skill-icon--hard" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">HTML &amp; CSS</h4>
+                <p class="skill-desc">Dasar pembuatan website.</p>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card--hard">
+              <div class="skill-icon skill-icon--hard" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
+              </div>
+              <div class="skill-body">
+                <h4 class="skill-name">Database / MySQL</h4>
+                <p class="skill-desc">Pengelolaan database.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="badge">Contact Me</span>
+          <h2 id="contact-title" class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Feel free to reach out. I'd love to connect with you!</p>
+        </header>
+
+        <div class="contact-wrapper">
+          <!-- Personal Contact Identity -->
+          <div class="contact-identity-card">
+            <div class="contact-identity-info">
+              <span class="contact-identity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21a8 8 0 0 0-16 0" />
+                  <circle cx="12" cy="8" r="4" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-identity-label">Personal Contact</span>
+                <h3 class="contact-identity-name">Nayla Rahma</h3>
+                <p class="contact-identity-note">Digital Business Student — Open for discussions, collaborations, and new opportunities.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Platform Cards -->
+          <div class="contact-grid">
+            <!-- Email -->
+            <article class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="M22 6l-10 7L2 6" />
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <h3 class="contact-platform">Email</h3>
+                <p class="contact-value">spanslate6@gmail.com</p>
+              </div>
+              <a href="mailto:spanslate6@gmail.com" class="btn btn-primary contact-btn">
+                Send Email
+              </a>
+            </article>
+
+            <!-- PLACEHOLDER WHATSAPP: Ganti href="https://wa.me/NOMOR_WHATSAPP_DI_SINI" dengan URL WhatsApp asli (contoh: https://wa.me/628xxxxxxxxxx) dan perbarui teks .contact-value sesuai kebutuhan -->
+            <article class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <h3 class="contact-platform">WhatsApp</h3>
+                <p class="contact-value contact-value--placeholder">6283865885057</p>
+              </div>
+              <a
+                href="https://wa.me/6283865885057?s=p"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary contact-btn"
+              >
+                Chat via WhatsApp
+              </a>
+            </article>
+
+            <!-- PLACEHOLDER INSTAGRAM: Ganti href="https://instagram.com/USERNAME_INSTAGRAM_DI_SINI" dengan URL profil Instagram asli dan perbarui teks .contact-value dengan username asli -->
+            <article class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <h3 class="contact-platform">Instagram</h3>
+                <p class="contact-value contact-value--placeholder">nyleall</p>
+              </div>
+              <a
+                href="https://www.instagram.com/nyleall?jplx=MWp1YjVodHlyNHZsNA=="
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary contact-btn"
+              >
+                Visit Instagram
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pesan" class="pesan section section--mint" aria-labelledby="pesan-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="badge">Let's Talk</span>
+          <h2 id="pesan-title" class="section-title">Send Me a Message</h2>
+          <p class="section-subtitle">Have a question or want to work together? Send me a message!</p>
+        </header>
+
+        <div class="pesan-container">
+          <form id="pesan-form" class="pesan-card" novalidate>
+            <div class="form-group">
+              <label for="sender-name" class="form-label">Your Name <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="sender-name"
+                name="name"
+                class="form-input"
+                placeholder="Masukkan nama kamu..."
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message-subject" class="form-label">Subject <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="message-subject"
+                name="subject"
+                class="form-input"
+                placeholder="Contoh: Kolaborasi proyek atau diskusi..."
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message-body" class="form-label">Your Message <span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea
+                id="message-body"
+                name="message"
+                class="form-input form-textarea"
+                rows="5"
+                placeholder="Tulis pesanmu untuk Nayla di sini..."
+                required
+              ></textarea>
+            </div>
+
+            <div id="pesan-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary pesan-submit-btn">
+                <span class="btn-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                </span>
+                <span>Send Message</span>
+              </button>
+              <p class="form-helper-note">
+                Pesan akan disiapkan untuk WhatsApp dan baru terkirim setelah kamu menekan tombol Send di aplikasi WhatsApp.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
